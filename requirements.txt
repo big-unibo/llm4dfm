@@ -6,7 +6,7 @@ scipy==1.18.1
 notebook==7.6.5
 matplotlib==3.11.2
 seaborn==0.13.2
-tqdm==4.70.1
+tqdm==4.70.2
 python-dotenv==1.2.4
 PyYAML==6.0.3
 openai==3.48.0
