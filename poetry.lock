@@ -3175,13 +3175,13 @@ files = [
 
 [[package]]
 name = "openai"
-version = "3.48.0"
+version = "3.74.1"
 description = "The official Python library for the openai API"
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "openai-3.48.0-py3-none-any.whl", hash = "sha256:1a798238712133c237712907cc68a059c10b264ca284b9d7f1c253212db67802"},
-    {file = "openai-3.48.0.tar.gz", hash = "sha256:8786c46c2496baef3ca840ff6abff59882a7735b08f610bfe96fcf407338527d"},
+    {file = "openai-3.74.1-py3-none-any.whl", hash = "sha256:9ec74ea45877387c6eb84c18eeedf2b7ca1327cd164d1a3abe1cb0d36cd28c6a"},
+    {file = "openai-3.74.1.tar.gz", hash = "sha256:d929e767ec9f855e329778ec1d2b10e6620808d7abe2665a70612ce3c33f63ba"},
 ]
 
 [package.dependencies]
@@ -3196,7 +3196,7 @@ typing-extensions = ">=4.14,<5"
 aiohttp = ["aiohttp (>=3.14.4)", "multidict (>=6.9.1)", "yarl (>=1.25.1)"]
 bedrock = ["botocore (>=1.40.0,<2)", "urllib3 (>=2.7.0,<3)"]
 datalib = ["numpy (>=1)", "pandas (>=1.2.3)"]
-realtime = ["websockets (>=13,<16)"]
+realtime = ["websockets (>=13,<18)"]
 vertex = ["google-auth[requests] (>=2.36,<3)"]
 voice-helpers = ["numpy (>=2.0.2)", "sounddevice (>=0.5.1)"]
 
@@ -5532,4 +5532,4 @@ cffi = ["cffi (>=1.11)"]
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.12"
-content-hash = "17f24279283f3df5110891de9da72cac0bc3b88c3e048ef16af692aaf93147a6"
+content-hash = "e0dc86708f9bcac6fa8e1d79a6adcfbba94475242dcc866e35c66eff5a15281e"
